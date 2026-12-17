@@ -372,6 +372,15 @@
             "keccak256": "0xc8ab28df9cdd96d22fabf3145d7bfc521c15195360e3cf00c63ecbdc6805640f",
             "sha256": "0xdca2e0b0d29af15c4a63a299ee24ccb517c5c042f0d44b5a01fa7853eaa9887a",
             "urls": []
+        },
+        {
+            "path": "solc-macosx-amd64-v0.8.34+commit.b6fb8798",
+            "version": "0.8.34",
+            "build": "commit.b6fb8798",
+            "longVersion": "0.8.34+commit.b6fb8798",
+            "keccak256": "0x064790b19a10a50dce2728857cd452d3a3714a1ec28b0e280d46e3a7e082f3b3",
+            "sha256": "0x6cdaed3df085bbfdf0f1e6e7940d7d03fcbcc02a9d48186a72b5dde17c6406f3",
+            "urls": []
         }
     ]
 }

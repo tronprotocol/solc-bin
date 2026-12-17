@@ -372,6 +372,15 @@
             "keccak256": "0xc7124d580b820ea1100903f2e604d57b5c5c9cc4b660e9077435e08b888da709",
             "sha256": "0xad23da547c2997289491c1db7c92a1ff965b68a3b95708505bc74001082ef22f",
             "urls": []
+        },
+        {
+            "path": "soljson-v0.8.34+commit.b6fb8798.js",
+            "version": "0.8.34",
+            "build": "commit.b6fb8798",
+            "longVersion": "0.8.34+commit.b6fb8798",
+            "keccak256": "0x019fe994b406781211d8a255da6262e39261696d4ec197c1f6e8cc767db18138",
+            "sha256": "0x1ef4174a2743dd78fde9d9ea553c9fda2ba07a2c2d2e041c741012f6b692f931",
+            "urls": []
         }
     ]
 }
