@@ -372,6 +372,15 @@
             "keccak256": "0x7982bb4628e48df9a72cfd7e2db3ca9d7a5b486060614034ad06b1a21c6d7265",
             "sha256": "0x65434eb5853db54d75734a2ab0b92ad83ea09485b11ee0672796293ae69a1176",
             "urls": []
+        },
+        {
+            "path": "solc-windows-amd64-v0.8.34+commit.b6fb8798.exe",
+            "version": "0.8.34",
+            "build": "commit.b6fb8798",
+            "longVersion": "0.8.34+commit.b6fb8798",
+            "keccak256": "0x25442328a42e5501e2a757f7eeccc7ad4a062989aa52473e3edc2442b2652dff",
+            "sha256": "0x1d045b9bb5d9c7c40251ad104419b5e8245d5f0645b33de785a7774694ffe587",
+            "urls": []
         }
     ]
 }

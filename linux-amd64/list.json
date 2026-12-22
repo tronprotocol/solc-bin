@@ -372,6 +372,15 @@
             "keccak256": "0x617bf35d593ff77b71076ea9ae827c2029d2780b238e26495e994cc3515d5bb0",
             "sha256": "0x4886a3cdee40b8d57972a8694bdfe4b50c629173bc2f797fe25bc43cf2c9c090",
             "urls": []
+        },
+        {
+            "path": "solc-linux-amd64-v0.8.34+commit.b6fb8798",
+            "version": "0.8.34",
+            "build": "commit.b6fb8798",
+            "longVersion": "0.8.34+commit.b6fb8798",
+            "keccak256": "0x5c8ed7214fb1a72d599d93c2e1a5b580e2d64524ebf41bc29548346309cbc50a",
+            "sha256": "0x5c0757b117a699706dc179f2e039b8a5a7929bdefd88fdbb051d8625b1814e0a",
+            "urls": []
         }
     ]
 }
